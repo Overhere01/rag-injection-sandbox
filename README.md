@@ -9,6 +9,9 @@ work for your app.
 Everything runs locally on a Mac with free, open-source models. The only costs are about
 8 GB of disk for the guardrail models, and computer time.
 
+New to it? The [User Guide (PDF)](docs/user-guide.pdf) walks through the app in plain
+language, with no technical background needed.
+
 ## What it does
 
 1. **Target.** You pick the system under attack:
