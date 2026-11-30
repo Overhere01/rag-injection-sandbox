@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "sandbox", "runtimeExecutable": "/opt/homebrew/bin/uv", "runtimeArgs": ["run", "streamlit", "run", "app.py", "--server.port", "8601"], "port": 8601},
+    {"name": "demo-rag", "runtimeExecutable": "/opt/homebrew/bin/uv", "runtimeArgs": ["run", "python", "-m", "ris.demo_server"], "port": 8765}
+  ]
+}

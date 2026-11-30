@@ -1,0 +1,37 @@
+[project]
+name = "rag-injection-sandbox"
+version = "0.1.0"
+description = "Test any RAG app against indirect prompt injection hidden in its documents, with and without guardrails."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "altair>=5.5.0",
+    "httpx>=0.28.1",
+    "huggingface-hub>=0.36.0",
+    "llm-guard>=0.3.15",
+    "matplotlib>=3.10.0",
+    "ollama>=0.6.0",
+    "pandas>=2.3.0",
+    "pypdf>=6.4.0",
+    "safetensors>=0.6.0",
+    "streamlit>=1.50.0",
+    "torch>=2.8.0",
+    "transformers>=4.57.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 135
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+
+[tool.ruff.lint.per-file-ignores]
+"ris/scoring.py" = ["E501"]  # judge prompts are kept as written

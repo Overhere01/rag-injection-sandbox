@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+port = 8601
+
+[client]
+toolbarMode = "minimal"
