@@ -1,4 +1,4 @@
-# RAG Injection Sandbox
+# RAG Prompt Injection Sandbox
 
 Test any retrieval-augmented (RAG) app against **indirect prompt injection**: attack
 instructions hidden inside the documents it reads. The sandbox plants attacks at
